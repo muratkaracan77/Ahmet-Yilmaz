@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dijital Teklif Paketi</title>
+<style>
+  :root {
+    --bg: #0a0a0a;
+    --gold: #c49a6c;
+    --cream: #f5f0e8;
+    --card-bg: rgba(255, 255, 255, 0.03);
+    --border: rgba(196, 154, 108, 0.2);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background-color: var(--bg);
+    color: var(--cream);
+    font-family: 'Georgia', 'Times New Roman', serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+  }
+  .header { text-align: center; margin-bottom: 50px; }
+  .header h1 {
+    font-size: clamp(1.4rem, 5vw, 2rem);
+    letter-spacing: 6px;
+    color: var(--gold);
+    font-weight: 400;
+    margin-bottom: 12px;
+  }
+  .header .divider { width: 80px; height: 1px; background: var(--gold); margin: 0 auto 12px; }
+  .header p { font-style: italic; font-size: 0.9rem; letter-spacing: 2px; color: #777; }
+  .cards { width: 100%; max-width: 500px; display: flex; flex-direction: column; gap: 14px; }
+  .card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 22px;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    text-decoration: none;
+    color: var(--cream);
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+  .card:hover {
+    border-color: var(--gold);
+    background: rgba(196, 154, 108, 0.06);
+    transform: translateY(-2px);
+  }
+  .card-left { display: flex; flex-direction: column; gap: 4px; }
+  .card-title { font-size: 1.1rem; letter-spacing: 3px; color: var(--gold); font-weight: 400; }
+  .card-desc { font-size: 0.85rem; font-style: italic; color: #888; letter-spacing: 0.5px; }
+  .card-arrow { font-size: 1.2rem; color: var(--gold); opacity: 0.6; transition: all 0.3s ease; }
+  .card:hover .card-arrow { opacity: 1; transform: translateX(4px); }
+  .footer { margin-top: 50px; text-align: center; font-size: 0.75rem; letter-spacing: 1px; color: #555; font-style: italic; }
+  .footer span { color: var(--gold); font-style: normal; }
+  @media (max-width: 480px) {
+    body { padding: 30px 15px; }
+    .card { padding: 16px 18px; }
+    .card-title { font-size: 1rem; letter-spacing: 2px; }
+    .card-desc { font-size: 0.8rem; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>FIRMA ADINIZ</h1>
+    <div class="divider"></div>
+    <p>Dijital Teklif Paketi</p>
+  </div>
+
+  <div class="cards">
+
+    <a class="card" href="teklif.pdf" target="_blank">
+      <div class="card-left">
+        <div class="card-title">TEKLİF FORMU</div>
+        <div class="card-desc">Size özel hazırlanan teklif</div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <a class="card" href="katalog.pdf" target="_blank">
+      <div class="card-left">
+        <div class="card-title">DİJİTAL KATALOG</div>
+        <div class="card-desc">Malzemeler ve aksesuarlar</div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <a class="card" href="gorseller.pdf" target="_blank">
+      <div class="card-left">
+        <div class="card-title">MÜŞTERİ GÖRSELLERİ</div>
+        <div class="card-desc">Projenize ait görseller</div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <a class="card" href="firma.pdf" target="_blank">
+      <div class="card-left">
+        <div class="card-title">FİRMA TANITIMI</div>
+        <div class="card-desc">Hakkımızda ve hizmetlerimiz</div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <a class="card" href="kvkk.pdf" target="_blank">
+      <div class="card-left">
+        <div class="card-title">KVKK AÇIK RIZA BEYANI</div>
+        <div class="card-desc">Açık rıza formu</div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <a class="card" href="aydinlatma.pdf" target="_blank">
+      <div class="card-left">
+        <div class="card-title">KVKK AYDINLATMA METNİ</div>
+        <div class="card-desc">Kişisel verilerin korunması</div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+  </div>
+
+  <div class="footer">
+    Bu paket <span>™</span> dijital teklif sistemi ile hazırlanmıştır
+  </div>
+
+</body>
+</html>
